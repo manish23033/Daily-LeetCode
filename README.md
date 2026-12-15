@@ -120,6 +120,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1539-kth-missing-positive-number](https://github.com/manish23033/daily_lc/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1816-truncate-sentence](https://github.com/manish23033/daily_lc/tree/main/1816-truncate-sentence/) | Easy |
 | [1848-minimum-distance-to-the-target-element](https://github.com/manish23033/daily_lc/tree/main/1848-minimum-distance-to-the-target-element/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/manish23033/daily_lc/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/manish23033/daily_lc/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/manish23033/daily_lc/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Prefix Sum
@@ -247,6 +248,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0073-set-matrix-zeroes](https://github.com/manish23033/daily_lc/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/manish23033/daily_lc/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/manish23033/daily_lc/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/manish23033/daily_lc/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2965-find-missing-and-repeated-values](https://github.com/manish23033/daily_lc/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -323,8 +325,10 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1306-jump-game-iii](https://github.com/manish23033/daily_lc/tree/main/1306-jump-game-iii/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/manish23033/daily_lc/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1306-jump-game-iii](https://github.com/manish23033/daily_lc/tree/main/1306-jump-game-iii/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/manish23033/daily_lc/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 <!---LeetCode Topics End-->
